@@ -351,6 +351,10 @@ private:
         {
             result += buffer.data();
         }
+        if (pclose(pipe.release()) != 0)
+        {
+            throw std::runtime_error("Preprocessor '" + preprocessor_exec + "' failed!");
+        }
         return result;
     #endif // _MSC_VER
     }
