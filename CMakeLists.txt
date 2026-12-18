@@ -2,11 +2,7 @@
 #                             Top xtypes build system
 #####################################################################################
 
-if(MSVC)
-    cmake_minimum_required(VERSION 3.22)
-else()
-    cmake_minimum_required(VERSION 3.16.3..3.22)
-endif()
+cmake_minimum_required(VERSION 3.30)
 
 project(xtypes
     VERSION "0.2.0"
